@@ -243,6 +243,7 @@ fun EmptyState(message: String) {
     Box(Modifier.fillMaxWidth().padding(28.dp), contentAlignment = Alignment.Center) { Text(message, color = Color.Gray) }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TransactionDialog(existing: MoneyTransaction?, categories: List<ExpenseCategory>, onDismiss: () -> Unit, onSave: (MoneyTransaction) -> Unit) {
     val context = LocalContext.current
